@@ -51,7 +51,7 @@
     const gl = canvas.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: 'low-power' });
     if (!gl) return null;
     const vs = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
-    const fs = `precision mediump float;varying vec2 v;uniform float t,intro,scr,asp;uniform sampler2D m;
+    const fs = `precision mediump float;varying vec2 v;uniform float t,intro,scr,asp;uniform vec3 face;uniform sampler2D m;
       float h(vec2 p){p=fract(p*vec2(123.34,345.45));p+=dot(p,p+34.345);return fract(p.x*p.y);}
       float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
         return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
@@ -63,6 +63,8 @@
         float low=1.-smoothstep(0.,.75,v.y);
         float a=smoothstep(.34,.82,f)*(.42+.5*low)+low*low*.35;
         a*=.8*(1.-texture2D(m,v).r*.95);
+        vec2 d=(v-face.xy)*vec2(asp,1.)/face.z;
+        a*=smoothstep(.6,1.5,length(d)); // smoke parts around the face
         a=mix(a,1.,smoothstep(0.,1.,intro*1.25-(1.-f)*.25));
         a=mix(a,1.,smoothstep(0.,1.,scr*1.5-(1.-f)*.5));
         a=clamp(a,0.,1.);
@@ -80,7 +82,7 @@
     const loc = gl.getAttribLocation(prog, 'p');
     gl.enableVertexAttribArray(loc);
     gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-    const u = {}; ['t', 'intro', 'scr', 'asp'].forEach(k => u[k] = gl.getUniformLocation(prog, k));
+    const u = {}; ['t', 'intro', 'scr', 'asp', 'face'].forEach(k => u[k] = gl.getUniformLocation(prog, k));
 
     // The pointer wipes fog away: a tiny 2D canvas holds the trail and slowly refills.
     const trail = document.createElement('canvas'); trail.width = 128; trail.height = 72;
@@ -97,6 +99,9 @@
       canvas.width = Math.min(640, Math.round(box.width * .45));
       canvas.height = Math.max(1, Math.round(canvas.width / asp));
       gl.viewport(0, 0, canvas.width, canvas.height);
+      // Face centre and radius, from the portrait's layout box (it sits centred, face 38% down)
+      const pic = $('.hero-portrait'), size = pic.offsetWidth;
+      gl.uniform3f(u.face, .5, 1 - (pic.offsetTop + size * .38) / box.height, size * .36 / box.height);
     };
     resize(); addEventListener('resize', resize);
     addEventListener('pointermove', e => { ptr = { x: e.clientX / box.width * 128, y: e.clientY / box.height * 72 }; }, { passive: true });
