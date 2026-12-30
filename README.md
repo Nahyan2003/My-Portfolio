@@ -28,10 +28,11 @@ Welcome to my professional portfolio! This site showcases my work in **AI Develo
 ---
 
 ## ✨ Key Features
-* **Custom Interactive Cursor:** A bespoke "dot-to-arrow" cursor logic for enhanced navigation.
-* **Fully Responsive:** Optimized for desktop, tablet, and mobile viewing.
-* **Modern UI/UX:** Built with Inter typography and a minimalist grid-based layout.
-* **Smooth Animations:** Utilizes CSS transitions and Cubic-Bezier curves for a premium feel.
+* **Poster-style hero:** Oversized lettering behind the portrait, with WebGL smoke that clears under the cursor.
+* **Scroll animations:** Built with GSAP and ScrollTrigger, with smooth scrolling from Lenis.
+* **Interactive demos:** Try the dehazing slider and the sentiment demo on the page.
+* **Fully responsive:** Works on desktop, tablet and mobile.
+* **Reduced motion:** Visitors who turn on "reduce motion" get a still version.
 
 ---
 

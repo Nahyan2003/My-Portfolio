@@ -1,379 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nahyan | AI & DS Engineer</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nahyan Ashraf | AI &amp; Data Science Engineer</title>
+  <meta name="description" content="Mohammed Nahyan Ashraf is an AI and data science engineer in Dubai, building models, AI agents and dashboards.">
+  <meta name="theme-color" content="#0B0607">
+  <meta property="og:title" content="Nahyan Ashraf, AI & Data Science Engineer">
+  <meta property="og:description" content="Models, AI agents and dashboards that make messy data clear. Based in Dubai.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nahyan2003.github.io/My-Portfolio/">
+  <meta property="og:image" content="https://nahyan2003.github.io/My-Portfolio/assets/images/hero.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0607'/%3E%3Ccircle cx='16' cy='17' r='8' fill='%23C4262E'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-    
-<div class="cursor-trail">
-    <div class="cursor-node main"></div>
-    <div class="cursor-node"></div>
-    <div class="cursor-node"></div>
-    <div class="cursor-node"></div>
-    <div class="cursor-node"></div>
-</div>
-   <!-- NAV BAR (SHIFTED LEFT TO FIT THE BLACK SECTION) -->
-<nav class="glow-nav">
-    <a href="#home" class="glow-nav-item">Home</a>
-    <a href="#about" class="glow-nav-item">About</a>
-    <a href="#skills" class="glow-nav-item">Skills</a>
-    <a href="#experience" class="glow-nav-item">Experience</a>
-    <a href="#projects" class="glow-nav-item">Projects</a>
-    <a href="#contact" class="glow-nav-item">Contact</a>
-</nav>
+<a class="skip" href="#about">Skip to content</a>
 
-<!-- HERO SECTION -->
-<!-- HERO SECTION -->
-<!-- HERO SECTION -->
-<section class="split-hero" id="home">
-    <!-- EXPANDED LEFT DARK PANEL -->
-    <div class="hero-left">
-        <div class="graphic-wrapper">
-            <div class="circle-accent"></div>
-            <div class="half-circle-accent"></div>
-            <div class="dots-pattern"></div>
-            
-            <!-- Transparent PNG image -->
-            <img src="assets/images/hero.png" alt="Mohammed Nahyan Ashraf" class="hero-person-img">
+<header class="nav" id="nav">
+  <a class="nav-name" href="#home">Nahyan Ashraf</a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-stage">
+      <div class="hero-disc" aria-hidden="true"></div>
+      <p class="hero-word" aria-hidden="true"><span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span></p>
+      <div class="hero-portrait"><img src="assets/images/hero.png" width="500" height="500" alt="Portrait of Nahyan Ashraf" fetchpriority="high"></div>
+      <div class="hero-floor" aria-hidden="true"></div>
+      <canvas class="hero-fog" id="fog" aria-hidden="true"></canvas>
+      <svg class="hero-seal" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+        <g class="seal-ring"><text><textPath href="#ring" textLength="284">MODELS  AGENTS  DASHBOARDS  </textPath></text></g>
+        <path class="seal-star" d="M60 38Q61 59 82 60Q61 61 60 82Q59 61 38 60Q59 59 60 38z"/>
+      </svg>
+      <div class="hero-side hero-left">
+        <p class="hero-fields">AI / ML / Data</p>
+        <ul><li>Machine learning</li><li>AI agents and automation</li><li>Data analytics</li></ul>
+        <p class="hero-quote">Turning data into business decisions.</p>
+      </div>
+      <div class="hero-side hero-right">
+        <h1>Nahyan <br>Ashraf</h1>
+        <p class="hero-role">AI &amp; Data Science Engineer</p>
+        <p class="hero-bio">I build models, agents and dashboards that make messy data clear. Based in Dubai.</p>
+        <dl class="hero-stats">
+          <div><dt>87%</dt><dd>sentiment accuracy</dd></div>
+          <div><dt>24 fps</dt><dd>video dehazing</dd></div>
+          <div><dt>10k+</dt><dd>records in dashboards</dd></div>
+        </dl>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#projects">See my projects</a>
+          <a class="btn btn-line" href="assets/resume.pdf" download="Nahyan-Ashraf-Resume.pdf">Download resume</a>
         </div>
+      </div>
+      <div class="hero-veil" aria-hidden="true"></div>
     </div>
+  </section>
 
-    <!-- NARROWER RIGHT ORANGE PANEL -->
-    <div class="hero-right">
-        <div class="hero-content">
-            <h1 class="hero-heading">
-                I'm <br>
-                <span>Nahyan Ashraf</span>
-            </h1>
-            <p class="hero-subtext">
-                AI Engineer | Data Analyst | Python • SQL • Power BI • LLMs • n8n | Turning Data into Business Decisions | Dubai
-            </p>
-            <a href="#projects" class="hero-cta-btn">View My Work</a>
-        </div>
+  <section class="about" id="about">
+    <div class="about-photo"><img src="assets/images/hero.png" width="500" height="500" alt="" loading="lazy"></div>
+    <div class="about-text">
+    <h2 class="title">About me</h2>
+    <p class="statement" id="statement">Most data arrives like a city in morning haze. The shapes are there, but nobody can act on them yet. I clear it: cleaning the data, training the model, and shipping something people use at work.</p>
+    <div class="about-more">
+      <p>I work across machine learning, deep learning, NLP and generative AI, mostly in Python, SQL and Power BI. My degree is a B.Tech in Artificial Intelligence and Data Science.</p>
+      <p>Right now I’m an AI engineer at ANT Engineering Consultants, leading development of the mobile app for their employee operations.</p>
     </div>
-</section>
-
-        <section class="content-section">
-            <div class="role-header">
-                <h2>AI & DATA SCIENCE</h2>
-                <h3>ENGINEER</h3>
-            </div>
-
-            <div class="bio-text">
-                <p>
-                    AI & Data Science Engineer skilled in Machine Learning, Deep Learning, NLP, Generative AI, and AI Automation. Proficient in Python, SQL, and Power BI, with experience building chatbots and delivering data-driven AI solutions.
-
-                </p>
-            </div>
-
-            <div class="actions">
-                <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="resume-oval" download>
-                    <span>Download Resume</span>
-                </a>
-
-               <div class="contact-social-bar">
-    <div class="contact-info-left">
-        <a href="https://mail.google.com/mail/u/0/#inbox?compose=new" target="_blank" rel="noopener noreferrer" class="contact-item">
-            <img src="assets/icons/envelope.png" class="contact-icon" alt="Email">
-            <span class="contact-text">nahyanashraf3878@gmail.com</span>
-        </a>
-        <a href="tel:+917306101323" class="contact-item">
-            <img src="assets/icons/whatsapp.png" class="contact-icon" alt="Phone">
-            <span class="contact-text">+971 561486552</span>
-        </a>
-        <a href="tel:+971 524219053" class="contact-item">
-            <img src="assets/icons/call-outgoing.png" class="contact-icon" alt="Phone">
-            <span class="contact-text">+971 561486552</span>
-        </a>
     </div>
-    <div class="social-icons-right">
-        <a href="https://www.linkedin.com/in/mohammed-nahyan-ashraf-98800b223/" target="_blank" class="social-icon-link">
-            <img src="assets/icons/linkedin.png" alt="LinkedIn">
-        </a>
-        <a href="https://www.facebook.com/nahyan.ashraf/" target="_blank" class="social-icon-link">
-            <img src="assets/icons/facebook.png" alt="Facebook">
-        </a>
-        <a href="https://www.instagram.com/nahyan_ashraf?igsh=Y3E2eHN3cDNtY21m" target="_blank" class="social-icon-link">
-            <img src="assets/icons/instagram.png" alt="Instagram">
-        </a>
-        <a href="https://github.com/Nahyan2003" target="_blank" class="social-icon-link">
-            <img src="assets/icons/github.png" alt="GitHub">
-        </a>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="skills-stage">
+      <h2 class="sr">Skills</h2>
+      <canvas id="points" aria-hidden="true"></canvas>
+      <div class="skills-text">
+        <article class="skill">
+          <p class="step">01</p>
+          <h3>Find the pattern</h3>
+          <p>I clean raw data, explore it, and test what it’s saying before anyone builds on it.</p>
+          <ul><li>Python</li><li>SQL</li><li>R</li><li>Pandas</li><li>NumPy</li><li>Excel</li><li>Seaborn</li></ul>
+        </article>
+        <article class="skill">
+          <p class="step">02</p>
+          <h3>Train the model</h3>
+          <p>Neural networks, computer vision and predictive models, measured against a real baseline.</p>
+          <ul><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li><li>CNNs</li><li>GANs</li></ul>
+        </article>
+        <article class="skill">
+          <p class="step">03</p>
+          <h3>Give it language</h3>
+          <p>Chatbots and agents that look up the right source first, then answer from it.</p>
+          <ul><li>LLMs</li><li>RAG</li><li>LangChain</li><li>CrewAI</li><li>Hugging Face</li><li>NLTK</li></ul>
+        </article>
+        <article class="skill">
+          <p class="step">04</p>
+          <h3>Put it to work</h3>
+          <p>Dashboards and automations that fit the way a team already works.</p>
+          <ul><li>Power BI</li><li>Tableau</li><li>n8n</li><li>Power Automate</li><li>Docker</li><li>Git</li></ul>
+        </article>
+      </div>
+      <div class="skills-progress" aria-hidden="true"><i></i></div>
     </div>
-</div>
-</div>
-            </div>
-        </section>
+  </section>
 
-    </main>
-<section id="about" class="about-section scroll-reveal">
-    <div class="about-container">
-        
-        <div class="about-top-meta">
-            <div class="number-box">02</div>
+  <section class="work" id="experience">
+    <h2 class="big">Experience</h2>
+    <div class="jobs">
+      <div class="track" aria-hidden="true"><i class="track-line"></i><i class="track-sun"></i></div>
+      <article class="job">
+        <p class="when">October 2026 to present</p>
+        <div>
+          <h3>AI Engineer</h3>
+          <a class="org" href="https://antcpl.com/" target="_blank" rel="noopener">ANT Engineering Consultants</a>
+          <p>I lead development of the company’s employee operations app, built with Flutter, Supabase and AI coding agents. It turns HR policies, 30+ SOP forms and department task sheets into digital workflows for attendance, leave, timesheets and approvals.</p>
+          <p>I also analysed task data from 6 departments, automated lateness alerts and reports, and planned the company-wide rollout with pilot testing.</p>
         </div>
-
-        <h2 class="about-title">WHO I AM</h2>
-        
-        <div class="about-description-wide">
-            <p>
-                AI, Data Science, and Data Analytics with hands-on experience in building intelligent systems and extracting insights from data. My expertise in machine learning, NLP, and generative AI, including developing AI-powered applications such as chatbots, allows me to build complex models that solve real-world problems by transforming raw data into actionable insights.
-            </p>
-
-            <p>
-                As an AI Data Section Observer, I have stayed at the forefront of the turning machine learning landscape, sharpening my skills in Python, data analysis, and predictive modeling. I focus on creating efficient architectures that bridge the gap between complex data processing and meaningful business outcomes through technological innovation.
-            </p>
-
+      </article>
+      <article class="job">
+        <p class="when">September to October 2026</p>
+        <div>
+          <h3>AI Engineer</h3>
+          <a class="org" href="https://www.raasagency.com" target="_blank" rel="noopener">Raas Agency</a>
+          <p>I helped build AI applications, chatbots and workflow automations in Python, taking repetitive tasks off the operations team.</p>
         </div>
+      </article>
+      <article class="job">
+        <p class="when">October 2025 to March 2026</p>
+        <div>
+          <h3>Data Analyst Trainee</h3>
+          <a class="org" href="https://datamites.com/" target="_blank" rel="noopener">DataMites</a>
+          <p>I delivered 3 end-to-end analytics projects, including medical report analysis and customer segmentation, and built Power BI dashboards tracking KPIs across 10,000+ customer records.</p>
+          <p>My shared Pandas and NumPy cleaning pipeline cut pre-processing time by more than 30% across team projects.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">June to September 2025</p>
+        <div>
+          <h3>Data Analyst Intern</h3>
+          <a class="org" href="https://www.unifiedmentor.com" target="_blank" rel="noopener">Unified Mentor</a>
+          <p>I validated 2 machine learning models that beat the existing rule-based baseline by over 15%, and brought manual pipeline work down from 6 hours a week to under 1.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">November 2021 to May 2025</p>
+        <div>
+          <h3>B.Tech, Artificial Intelligence and Data Science</h3>
+          <span class="org">APJ Abdul Kalam Technological University</span>
+          <p>Studied at MES College of Engineering, Kuttippuram.</p>
+        </div>
+      </article>
     </div>
-</section>
-<section id="skills" class="skills-section scroll-reveal">
-    <div class="skills-container">
-        
-        <div class="skills-grid">
-            <div class="skills-left">
-                <h2 class="skills-title">PERSONAL<br>SKILLS</h2>
-                
-                <div class="skills-description">
-                    <p>
-                        I BRING A STRONG BLEND OF TECHNICAL EXPERTISE, ANALYTICAL THINKING, AND PROBLEM-SOLVING ABILITY THAT ENABLES ME TO DESIGN, ANALYZE, AND DEPLOY INTELLIGENT DATA-DRIVEN SOLUTIONS. I AM COMFORTABLE WORKING ACROSS THE FULL DATA LIFECYCLE
-                    </p>
-                </div>
-            </div>
+  </section>
 
-            <div class="skills-right">
-                <div class="skill-circle">
-                    <span>MACHINE<br>LEARNING<br>& AI</span>
-                </div>
-                <div class="skill-circle">
-                    <span>DATA<br>ANALYSIS &<br>INSIGHTS</span>
-                </div>
-                <div class="skill-circle">
-                    <span>PYTHON &<br>DATA TOOLS</span>
-                </div>
-            </div>
-        </div>
+  <section class="projects" id="projects">
+    <div class="projects-stage">
+      <div class="rail" id="rail">
+        <div class="rail-title"><h2 class="big">Featured work</h2><p>Four things I’ve built. Try the first two.</p></div>
+
+        <article class="project p-haze">
+          <div class="demo dehaze" id="dehaze">
+            <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <defs>
+                <g id="city">
+                  <circle class="c-sun" cx="560" cy="215" r="92"/>
+                  <path class="c-far" d="M0 600V420h60v-50h50v70h40v-110h46v90h54v-60h60v80h50v-120h40v100h60v-70h70v60h50v-110h46v120h64v-60h50v80h60v150z"/>
+                  <path class="c-mid" d="M0 600V480h70v-90h20l20-30 20 30h20v80h60v-110h70v120h40v-70h30V340l14-60 8-90 6-130 6 130 8 90 14 60v90h40v60h50v-90q40-70 80-90v200h50v-100h70v90h60v-60h74v170z"/>
+                  <path class="c-near" d="M0 600v-60h90v-50h70v40h80v-60h50v70h110v-30h90v40h70v-70h60v60h90v-40h90v100z"/>
+                </g>
+              </defs>
+              <use href="#city"/>
+            </svg>
+            <div class="haze-layer" aria-hidden="true"></div>
+            <div class="haze-handle" aria-hidden="true"></div>
+            <input type="range" min="0" max="100" value="28" aria-label="Drag to clear the haze">
+          </div>
+          <div class="info">
+            <h3>Real-time dehazing</h3>
+            <p>A GAN that removes haze from images and live video, served through a Flask API. It improved PSNR by 28% over baseline filters and runs at 24 frames per second.</p>
+            <p class="stack">PyTorch, OpenCV, Flask</p>
+            <a class="btn btn-solid" href="https://github.com/Nahyan2003/Real-Time-Dehazing-Using-AI" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="project p-mood">
+          <div class="demo mood">
+            <label for="moodInput">Type a sentence</label>
+            <textarea id="moodInput" rows="3" maxlength="140" spellcheck="false">I love the new design but the battery life is terrible</textarea>
+            <p class="mood-words" id="moodWords" aria-hidden="true"></p>
+            <div class="mood-scale" aria-hidden="true"><i id="moodDot"></i></div>
+            <p class="mood-out" id="moodOut" role="status">Neutral</p>
+            <p class="note">This demo uses a small word list, not the trained model.</p>
+          </div>
+          <div class="info">
+            <h3>Twitter sentiment analysis</h3>
+            <p>A classifier that reads tweets as positive, negative or neutral. Trained on 50,000 tweets, it reaches 87% accuracy and feeds a dashboard of sentiment trends.</p>
+            <p class="stack">Python, TF-IDF, Logistic Regression</p>
+            <a class="btn btn-solid" href="https://github.com/Nahyan2003/X-Twitter-Sentiment-Analysis-using-NLP-and-Data-Visulaization" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="project p-lead">
+          <div class="demo lead">
+            <p class="lead-cap">Research time per lead</p>
+            <div class="bar"><span>By hand, about 15 minutes</span><i style="--w:1"></i></div>
+            <div class="bar bar-bot"><span>With the bot, under 30 seconds</span><i style="--w:.033"></i></div>
+          </div>
+          <div class="info">
+            <h3>AI lead enrichment bot</h3>
+            <p>It gathers public web data about a sales lead, pulls out the useful details and writes a short brief. The usable lead pool grew 3x.</p>
+            <p class="stack">Python, Selenium, OpenAI API</p>
+            <a class="btn btn-solid" href="https://github.com/Nahyan2003/ai-lead-enrichment-bot" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="project p-rag">
+          <div class="demo rag" role="img" aria-label="Illustration: a customer question is matched to one policy document, and the answer is written from it.">
+            <p class="q">Can I change my delivery address?</p>
+            <div class="docs"><span>Returns</span><span class="hit">Delivery</span><span>Payments</span><span>Warranty</span></div>
+            <p class="a">Yes, any time before the order ships. This comes from the Delivery policy.</p>
+          </div>
+          <div class="info">
+            <h3>AI customer support agent</h3>
+            <p>A support assistant that answers policy and knowledge-base questions on its own, so people only handle the queries that need them.</p>
+            <p class="stack">RAG, Pinecone, Hugging Face, FastAPI, n8n</p>
+            <a class="btn btn-solid" href="https://github.com/Nahyan2003/AI-Customer-Support-Website" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </article>
+      </div>
     </div>
-</section>
-<section id="experience" class="experience-section scroll-reveal">
-    <div class="experience-container">
-        
-        <div class="experience-header">
-            <h2 class="section-main-title">WORK<br>EXPERIENCE</h2>
-            <div class="number-box-right">04</div>
-        </div>
+  </section>
 
-        <div class="experience-grid">
-            <div class="exp-date-col">
-                <div class="exp-year">2025</div>
-                <div class="exp-months">JUNE - SEPTEMBER</div>
-            </div>
-
-            <div class="exp-details-col">
-                <h3 class="job-role">DATA ANALYST</h3>
-                <a href="https://www.unifiedmentor.com" target="_blank" class="job-link">WWW.UNIFIEDMENTOR.COM</a>
-                
-                <div class="job-description">
-                    <p>
-                        I COMPLETED INTERNSHIP AS A DATA ANALYST, WHERE I WORKED ON COLLECTING, CLEANING, AND ANALYZING STRUCTURED DATASETS TO SUPPORT BUSINESS AND PROJECT REQUIREMENTS. DURING THIS PERIOD, I ASSISTED IN CREATING ANALYTICAL REPORTS, DASHBOARDS, AND DATA VISUALIZATIONS TO IDENTIFY TRENDS AND INSIGHTS. I COLLABORATED WITH TEAM MEMBERS TO IMPROVE DATA ACCURACY, AUTOMATE ROUTINE ANALYSIS TASKS, AND SUPPORT DATA-DRIVEN DECISION-MAKING USING PYTHON AND ANALYTICAL TOOLS.
-                    </p>
-                </div>
-            </div>
-        </div>
-        <div class="experience-grid">
-            <div class="exp-date-col">
-                <div class="exp-year">2025 - 2026</div>
-                <div class="exp-months">SEPTEMBER - MARCH</div>
-            </div>
-
-            <div class="exp-details-col">
-                <h3 class="job-role">DATA ANALYST</h3>
-                <a href="https://datamites.com/?srsltid=AfmBOoo15pNDwrKf2Dq3M3jngT5txwU72g-TDB-BKBxzjlpDwk_sM2Zp" target="_blank" class="job-link">WWW.DATAMITES.COM</a>
-                
-                <div class="job-description">
-                    <p>
-                        I COMPLETED PROFESSIONAL TRAINING PROGRAM IN DATA ANALYTICS AT DATAMITES, WHERE I GAINED HANDS-ON EXPERIENCE IN DATA COLLECTION, CLEANING, EXPLORATORY DATA ANALYSIS, AND VISUALIZATION USING PYTHON, SQL, AND POWER BI. I WORKED ON PROJECTS SUCH AS MEDICAL RECORDS ANALYSIS, CUSTOMER SEGMENTATION, AND PURCHASE PATTERN ANALYTICS TO IDENTIFY TRENDS, GENERATE INSIGHTS, AND BUILD INTERACTIVE DASHBOARDS THAT SUPPORT DATA-DRIVEN DECISION-MAKING.
-                    </p>
-                </div>
-            </div>
-        </div>
+  <section class="contact" id="contact">
+    <div class="contact-disc" aria-hidden="true"></div>
+    <div class="contact-in">
+      <h2 class="big">Let’s clear something up</h2>
+      <p class="contact-lead">Tell me about the data you can’t make sense of, or the task you’d like to stop doing by hand.</p>
+      <a class="mail" href="mailto:nahyanashraf3878@gmail.com">nahyanashraf3878<wbr>@gmail.com</a>
+      <div class="contact-actions">
+        <button class="btn btn-solid" id="copyMail" type="button">Copy email</button>
+        <a class="btn btn-ghost" href="https://wa.me/971561486552" target="_blank" rel="noopener">Message on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+971561486552">Call +971 56 148 6552</a>
+      </div>
     </div>
-
-    <div class="experience-grid">
-            <div class="exp-date-col">
-                <div class="exp-year">2026</div>
-                <div class="exp-months">SEPTEMBER - OCTOBER</div>
-            </div>
-
-            <div class="exp-details-col">
-                <h3 class="job-role">AI ENGINEER</h3>
-                <a href="https://www.raasagency.com" target="_blank" class="job-link">WWW.RAASAGENCY.COM</a>
-                
-                <div class="job-description">
-                    <p>
-                        I WORKED AS AN AI ENGINEER AT RAAS AGENCY, WHERE I CONTRIBUTED TO DEVELOPING AI-POWERED APPLICATIONS, CHATBOTS, AND WORKFLOW AUTOMATIONS USING PYTHON AND AI TOOLS. I FOCUSED ON AUTOMATING TASKS, IMPROVING EFFICIENCY, AND BUILDING PRACTICAL AI SOLUTIONS TO SUPPORT BUSINESS OPERATIONS.
-                    </p>
-                </div>
-            </div>
-        </div>
+    <div class="scan">
+      <h3 class="title">Scan to connect</h3>
+      <a href="https://www.linkedin.com/in/mohammed-nahyan-ashraf-98800b223/" target="_blank" rel="noopener"><img src="assets/images/qr-linkedin.svg" width="150" height="150" alt="QR code for LinkedIn"><span>LinkedIn</span></a>
+      <a href="https://github.com/Nahyan2003" target="_blank" rel="noopener"><img src="assets/images/qr-github.svg" width="150" height="150" alt="QR code for GitHub"><span>GitHub</span></a>
     </div>
+    <footer>
+      <p>© 2026 Mohammed Nahyan Ashraf, Dubai</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/mohammed-nahyan-ashraf-98800b223/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/Nahyan2003" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.instagram.com/nahyan_ashraf" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/nahyan.ashraf/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </footer>
+  </section>
+</main>
 
-    <div class="experience-grid">
-            <div class="exp-date-col">
-                <div class="exp-year">2026 - PRESENT</div>
-                <div class="exp-months">OCTOBER</div>
-            </div>
-
-            <div class="exp-details-col">
-                <h3 class="job-role">AI ENGINEER</h3>
-                <a href="https://antcpl.com/" target="_blank" class="job-link">WWW.ANTCPL.COM</a>
-                
-                <div class="job-description">
-                    <p>
-                        AS AN AI ENGINEER AT ANT ENGINEERING CONSULTANTS, I LEAD THE DEVELOPMENT OF THE COMPANY’S EMPLOYEE OPERATIONS MOBILE APP USING AI CODING AGENTS, BUILT WITH FLUTTER AND SUPABASE. I TURNED HR POLICIES, 30+ SOP FORMS AND DEPARTMENT TASK SHEETS INTO DIGITAL WORKFLOWS FOR ATTENDANCE, LEAVE, TIMESHEETS AND APPROVALS. I ALSO ANALYSED TASK DATA FROM 6 DEPARTMENTS, AUTOMATED LATENESS ALERTS AND REPORTS, AND PLANNED THE COMPANY-WIDE ROLLOUT WITH PILOT TESTING.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<section id="projects" class="projects-section scroll-reveal">
-    <div class="projects-container">
-        
-        <div class="projects-header">
-            <h2 class="section-main-title">SELECTED<br>PROJECTS</h2>
-            <div class="number-box-right">05</div>
-        </div>
-
-        <div class="projects-grid">
-            
-            <a href="https://github.com/Nahyan2003/X-Twitter-Sentiment-Analysis-using-NLP-and-Data-Visulaization" target="_blank" class="project-box">
-                <div class="box-header">
-                    <span class="p-number">01</span>
-                    <span class="p-category">AI / NLP</span>
-                </div>
-                
-                <div class="box-content">
-                    <h3>TWITTER SENTIMENT ANALYSIS</h3>
-                    <p>It pulls live data via the X API and uses a model (like VADER or BERT) to score text as Positive, Negative, or Neutral.</p>
-                </div>
-                <div class="box-footer">
-                    <div class="github-link-wrapper">
-                        <span>VIEW</span>
-                        <img src="assets/icons/github.png" class="footer-github-icon" alt="GitHub">
-                    </div>
-                    <span class="arrow">→</span>
-                </div>
-            </a>
-
-            <a href="https://github.com/Nahyan2003/Real-Time-Dehazing-Using-AI" target="_blank" class="project-box">
-                <div class="box-header">
-                    <span class="p-number">02</span>
-                    <span class="p-category">AI /DATA SCIENCE</span>
-                </div>
-                <div class="box-content">
-                    <h3>REAL TIME DEHAZING USING AI</h3>
-                    <p>It uses Convolutional Neural Networks (CNNs) or GANs to estimate the "depth" of the haze and "subtract" it from the image and videoto reveal hidden details.</p>
-                </div>
-                <div class="box-footer">
-                    <div class="github-link-wrapper">
-                        <span>VIEW</span>
-                        <img src="assets/icons/github.png" class="footer-github-icon" alt="GitHub">
-                    </div>
-                    <span class="arrow">→</span>
-                </div>
-            </a>
-
-            <a href="https://github.com/Nahyan2003/ai-lead-enrichment-bot" target="_blank" class="project-box">
-                <div class="box-header">
-                    <span class="p-number">03</span>
-                    <span class="p-category">LeadGen AI</span>
-                </div>
-                <div class="box-content">
-                    <h3>AI LEAD ENRICHMENT BOT</h3>
-                    <p>The bot "scrapes" the web (LinkedIn, company sites) and uses an LLM (like GPT-4) to summarize the person’s role, recent news, and pain points.</p>
-                </div>
-                <div class="box-footer">
-                    <div class="github-link-wrapper">
-                        <span>VIEW</span>
-                        <img src="assets/icons/github.png" class="footer-github-icon" alt="GitHub">
-                    </div>
-                    <span class="arrow">→</span>
-                </div>
-            </a>
-
-            <a href="https://github.com/Nahyan2003/AI-Customer-Support-Website.git" target="_blank" class="project-box">
-                <div class="box-header">
-                    <span class="p-number">04</span>
-                    <span class="p-category">RAG & AI</span>
-                </div>
-                <div class="box-content">
-                    <h3>AI CUSTOMER SUPPORT AGENT</h3>
-                    <p>Built an AI-powered support system that reduced manual customer query handling by automatically answering policy and knowledge-base questions using RAG, Pinecone, Hugging Face, FastAPI, and n8n automation.</p>
-                </div>
-                <div class="box-footer">
-                    <div class="github-link-wrapper">
-                        <span>VIEW</span>
-                        <img src="assets/icons/github.png" class="footer-github-icon" alt="GitHub">
-                    </div>
-                    <span class="arrow">→</span>
-                </div>
-            </a>
-
-        </div>
-    </div>
-</section>
-<section id="contact" class="contact-section scroll-reveal">
-    <div class="contact-container">
-        
-        <div class="contact-header">
-            <h2 class="section-main-title">GET IN<br>TOUCH</h2>
-            <div class="number-box-right">06</div>
-        </div>
-
-        <div class="kinetic-contact-grid">
-    <a href="https://mail.google.com/mail/u/0/#inbox?compose=new" target="_blank" rel="noopener noreferrer"class="contact-zone zone-invert reveal-item">
-        <div class="zone-content">
-            <span class="zone-tag">01 / EMAIL</span>
-            <h3 class="zone-title">nahyanashraf3878<br>@gmail.com</h3>
-        </div>
-    </a>
-
-            <a href="tel:+917306101323" class="contact-zone zone-stretch reveal-item">
-                <div class="zone-content">
-                    <span class="zone-tag">02 / CALL / WHATSAPP</span>
-                    <h3 class="zone-title">+971 5614<br>86552</h3>
-                </div>
-            </a>
-
-           <a href="https://www.linkedin.com/in/mohammed-nahyan-ashraf-98800b223/" target="_blank" rel="noopener noreferrer" class="contact-zone zone-marquee reveal-item">
-    <div class="zone-content">
-        <span class="zone-tag">03 / SOCIAL</span>
-        <h3 class="zone-title">LINKEDIN</h3>
-        <div class="marquee-sub">FOLLOW • FOLLOW • FOLLOW</div>
-    </div>
-</a>
-
-            <div class="contact-zone zone-blur reveal-item">
-                <div class="zone-content">
-                    <span class="zone-tag">04 / BASE</span>
-                    <h3 class="zone-title">D U B A I<br>UAE</h3>
-                </div>
-            </div>
-
-        </div>
-
-        <footer class="footer-container">
-    <p class="copyright-text">© 2026 MOHAMMED NAHYAN ASHRAF. ALL RIGHTS RESERVED.</p>
-</footer>
-    </div>
-</section>
-    <script src="script.js"></script>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="script.js" defer></script>
 </body>
 </html>
-
-
